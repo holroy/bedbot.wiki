@@ -2,6 +2,10 @@ All events listed here have been subscribed to, and attempted triggered locally 
 
 ## Local response
 These events are _only_ triggered if done in the game client connection to the wsserver.
+* [[wsevent-BookCopied]]
+* [[wsevent-BookEdited]]
+* [[wsevent-BlockPlaced]]
+* [[wsevent-BlockBroken]]
 * [[wsevent-ItemAcquired]]
 * [[wsevent-ItemCrafted]]
 * [[wsevent-ItemDropped]]
@@ -14,4 +18,12 @@ These events are _only_ triggered if done in the game client connection to the w
 
 ## No response?
 These seems to generate no response when subscribed to:
-* PlayerLeave, PlayerJoin
+
+* PlayerLeave, PlayerJoin – Joined and left from another device to multiplayer game
+* AppPaused, AppResumed, AppSuspended – Not triggered locally
+* BlockPlacedByCommand – Doing `/setblock` for `/fill` in either chat or by command block, didn't trigger this
+
+## How to trigger these?
+
+* BlockFound
+* BookExported
