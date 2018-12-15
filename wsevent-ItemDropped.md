@@ -2,6 +2,7 @@ Subscribe to `ItemDropped`.
 
 ## Example event
 ```json
+  {
     "body": {
       "eventName": "ItemDropped",
       "measurements": {
