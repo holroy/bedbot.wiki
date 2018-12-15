@@ -1,7 +1,7 @@
 Subscribe to `MobKilled`.
 
 ## Example event
-After killing the Wither. Expected [[wsevent-BossKilled]], but got only this one.
+After killing the Wither. See also [[wsevent-BossKilled]].
 ```json
   {
     "body": {
