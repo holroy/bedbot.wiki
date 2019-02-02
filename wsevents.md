@@ -27,3 +27,16 @@ These seems to generate no response when subscribed to:
 
 * BlockFound
 * BookExported
+
+## Events renamed in code (not tested)
+
+These are based upon dialog with Discord/github user SupremeMortal who looked through some BDS-related code.
+
+* DefaultGameTypeChanged -> WorldGameModeSet
+* AppConfigurationChanged -> ConfigurationChanged
+* BlockPlacedByCommand -> BlockPlaced
+* CraftingSessionEnd -> CraftingSessionCompleted
+* EntityDanced -> MobDanced
+* EntityInteracted -> MobInteracted
+* GameTypeChanged -> PlayerGameModeSet
+* TradeComplete -> ItemTraded
